@@ -1,0 +1,12 @@
+2025-12-15 10:58:48 | [32mINFO    [0m | image_converter | main.py:61 | setup_environment() | 🚀 Image Converter 애플리케이션 초기화
+2025-12-15 10:58:48 | [32mINFO    [0m | image_converter | main.py:62 | setup_environment() | 📁 작업 디렉토리: /Users/max/Desktop/dev-py/image-converter
+2025-12-15 10:58:48 | [32mINFO    [0m | image_converter | main.py:63 | setup_environment() | 🐍 Python 버전: 3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)]
+2025-12-15 10:58:48 | [32mINFO    [0m | image_converter | main.py:170 | main() | 🎯 GUI 애플리케이션 시작
+2025-12-15 11:12:38 | [32mINFO    [0m | image_converter | main.py:61 | setup_environment() | 🚀 Image Converter 애플리케이션 초기화
+2025-12-15 11:12:38 | [32mINFO    [0m | image_converter | main.py:62 | setup_environment() | 📁 작업 디렉토리: /Users/max/Desktop/dev-py/image-converter
+2025-12-15 11:12:38 | [32mINFO    [0m | image_converter | main.py:63 | setup_environment() | 🐍 Python 버전: 3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)]
+2025-12-15 11:12:38 | [32mINFO    [0m | image_converter | main.py:170 | main() | 🎯 GUI 애플리케이션 시작
+2025-12-15 11:20:09 | [32mINFO    [0m | image_converter | main.py:61 | setup_environment() | 🚀 Image Converter 애플리케이션 초기화
+2025-12-15 11:20:09 | [32mINFO    [0m | image_converter | main.py:62 | setup_environment() | 📁 작업 디렉토리: /Users/max/Desktop/dev-py/image-converter
+2025-12-15 11:20:09 | [32mINFO    [0m | image_converter | main.py:63 | setup_environment() | 🐍 Python 버전: 3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 17.0.0 (clang-1700.4.4.1)]
+2025-12-15 11:20:09 | [32mINFO    [0m | image_converter | main.py:170 | main() | 🎯 GUI 애플리케이션 시작
