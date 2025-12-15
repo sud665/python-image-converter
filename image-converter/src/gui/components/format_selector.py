@@ -36,7 +36,7 @@ class FormatSelector(tk.Frame):
             ("ICO (.ico)", "ICO")
         ]
         
-        self.current_format = "JPEG"  # React의 selectedFormat state와 유사
+        self.current_format = "WEBP"  # React의 selectedFormat state와 유사
         
         self._create_widgets()
         self._setup_layout()
@@ -75,7 +75,7 @@ class FormatSelector(tk.Frame):
                  foreground=[('readonly', '#e0e0e0')])
         
         # 기본값 설정
-        self.combobox.set("JPEG (.jpg)")
+        self.combobox.set("WEBP (.webp)")
         
         # 이벤트 바인딩 (React의 onChange와 유사)
         self.combobox.bind("<<ComboboxSelected>>", self._on_selection_change)
@@ -83,7 +83,7 @@ class FormatSelector(tk.Frame):
         # 포맷 설명 라벨
         self.description_label = tk.Label(
             self,
-            text=self._get_format_description("JPEG"),
+            text=self._get_format_description("WEBP"),
             font=("Arial", 8),
             bg="#2b2b2b",
             fg="#b0b0b0",

@@ -13,7 +13,7 @@ class QualitySlider(tk.Frame):
     React의 <input type="range" onChange={handleChange} />와 유사
     """
     
-    def __init__(self, parent: tk.Widget, initial_value: int = 85, on_change: Optional[Callable] = None):
+    def __init__(self, parent: tk.Widget, initial_value: int = 100, on_change: Optional[Callable] = None):
         """
         품질 슬라이더 초기화
         

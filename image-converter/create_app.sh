@@ -30,11 +30,18 @@ cat > "${MACOS_DIR}/${APP_NAME}" << 'EOF'
 # 프로젝트 루트 디렉토리 찾기
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 APP_DIR="$(cd "${SCRIPT_DIR}/../.." && pwd)"
-PROJECT_ROOT="$(dirname "${APP_DIR}")"
+PROJECT_ROOT="${APP_DIR%/*}"
 
-# 가상환경 활성화 (있는 경우)
+# 가상환경 Python 경로 설정
 if [ -d "${PROJECT_ROOT}/venv" ]; then
-    source "${PROJECT_ROOT}/venv/bin/activate"
+    VENV_PYTHON="${PROJECT_ROOT}/venv/bin/python3"
+    if [ -f "${VENV_PYTHON}" ]; then
+        PYTHON_CMD="${VENV_PYTHON}"
+    else
+        PYTHON_CMD="python3"
+    fi
+else
+    PYTHON_CMD="python3"
 fi
 
 # Python 경로 설정
@@ -44,7 +51,7 @@ export PYTHONPATH="${PROJECT_ROOT}:${PYTHONPATH}"
 cd "${PROJECT_ROOT}"
 
 # 애플리케이션 실행
-python3 main.py "$@"
+"${PYTHON_CMD}" main.py "$@"
 EOF
 
 # 실행 권한 부여

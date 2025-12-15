@@ -259,35 +259,39 @@ class ImageConverterApp(tk.Tk):
         React의 ActionSection 컴포넌트와 유사
         """
         action_frame = tk.Frame(parent, bg="#1e1e1e")
-        action_frame.pack(fill="x")
+        action_frame.pack(fill="x", pady=(0, 10))
+        
+        # 버튼들을 좌우로 균등하게 배치하기 위한 컨테이너
+        button_container = tk.Frame(action_frame, bg="#1e1e1e")
+        button_container.pack(fill="x", expand=True)
         
         # 변환 시작 버튼 (JavaScript의 <button onClick={startConversion}>와 유사)
         self.convert_btn = tk.Button(
-            action_frame,
+            button_container,
             text="🚀 변환 시작",
             command=self.on_convert,  # JavaScript의 onClick={onConvert}와 유사
             bg="#e74c3c",
             fg="black",
-            font=("Arial", 12, "bold"),
+            font=("Arial", 11, "bold"),
             cursor="hand2",
-            padx=30,
-            pady=10
+            padx=15,
+            pady=8
         )
-        self.convert_btn.pack(side="left")
+        self.convert_btn.pack(side="left", fill="x", expand=True, padx=(0, 5))
         
         # 출력 폴더 열기 버튼
         self.open_output_btn = tk.Button(
-            action_frame,
+            button_container,
             text="📁 출력 폴더 열기",
             command=self.on_open_output_folder,
             bg="#95a5a6",
             fg="black",
             font=("Arial", 10),
             cursor="hand2",
-            padx=20,
-            pady=10
+            padx=15,
+            pady=8
         )
-        self.open_output_btn.pack(side="right")
+        self.open_output_btn.pack(side="right", fill="x", expand=True, padx=(5, 0))
     
     # 이벤트 핸들러들 (JavaScript의 event handlers와 동일한 개념)
     
